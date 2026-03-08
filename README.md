@@ -1,11 +1,25 @@
-# SimGroup-FS: A Graph-Based Framework for Multi-Way Redundancy Elimination in Supervised Feature Selection
+# SimGroup-FS: Multi-Way Redundancy Modeling for Interpretable Feature Selection
 
-This repository contains the official MATLAB implementation of the **SimGroup-FS** algorithm, introduced in our paper:
+Official implementation of the paper published in **IEEE Access (Vol. 14, 2026)**.
 
-> **SimGroup-FS: A Graph-Based Framework for Multi-Way Redundancy Elimination in Supervised Feature Selection**  
-> Author: [Mohammad Hossein Safarpour]  
-> Journal: [To be added when published]  
-> DOI: [To be added when published]
+📄 **Paper:** [IEEE Xplore Link](https://ieeexplore.ieee.org/document/10.1109/ACCESS.2026.3667273)  
+🆔 **DOI:** 10.1109/ACCESS.2026.3667273  
+💾 **Data & Code:** [Zenodo DOI](https://doi.org/10.5281/zenodo.18215330)  
+📄 **License:** CC BY 4.0
+
+## Citation
+If you use this code in your research, please cite our paper:
+
+```bibtex
+@ARTICLE{10.1109/ACCESS.2026.3667273,
+  author={Safarpour, Mohammad Hossein},
+  journal={IEEE Access}, 
+  title={SimGroup-FS: Multi-Way Redundancy Modeling for Interpretable Feature Selection in Supervised Learning}, 
+  year={2026},
+  volume={14},
+  pages={30327-30338},
+  doi={10.1109/ACCESS.2026.3667273}
+}
 
 ## 📋 Overview
 
